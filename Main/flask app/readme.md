@@ -1,5 +1,9 @@
 
-# LLM-Based RAG System
+# LLM-Based RAG System (legacy notes)
+
+For current setup, commands, supported environment and known limitations,
+see the repository-root [README](../../README.md). The historical instructions
+below refer to placeholder paths and are retained for context only.
 
 ## Overview
 

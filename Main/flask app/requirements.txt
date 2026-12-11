@@ -1,11 +1,2 @@
-streamlit
-requests
-Flask
-serpapi
-google-search-results
-beautifulsoup4
-scikit-learn
-sentence-transformers
-numpy
-python-dotenv
-google-generativeai
+# Tested dependency snapshot for 64-bit Windows and Python 3.11.
+-r requirements-lock.txt
